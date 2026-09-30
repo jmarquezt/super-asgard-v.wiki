@@ -17,11 +17,11 @@ Manual de usuario de Super Asgard-V, un simulador educativo del procesador DLX/A
 ## Índice
 
 ### 1. [Manual de instalación](Manual-de-instalacion)
-- 1.1 Requisitos previos
-- 1.2 Instalación nativa en Linux
-- 1.3 Instalación con Docker
+- [1.1 Requisitos previos](Manual-de-instalacion#11-requisitos-previos)
+- [1.2 Instalación nativa en Linux](Manual-de-instalacion#12-instalación-nativa-en-linux)
+- [1.3 Instalación con Docker](Manual-de-instalacion#13-instalación-con-docker)
 
-### 2. Manual de usuario
+### 2. [Manual de usuario](Manual-de-usuario)
 - [2.1 Requisitos previos](Manual-de-usuario#21-requisitos-previos)
 - [2.2 Interfaz de usuario](Manual-de-usuario#22-interfaz-de-usuario)
 - [2.3 Configuración de la ejecución](Configuracion)

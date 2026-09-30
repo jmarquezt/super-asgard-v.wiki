@@ -1,9 +1,13 @@
 **[Super Asgard-V](Home)**
 
-**1. [Instalación](Manual-de-instalacion)**
+**1. [Manual de instalación](Manual-de-instalacion)**
+- [Requisitos previos](Manual-de-instalacion#11-requisitos-previos)
+- [Instalación nativa en Linux](Manual-de-instalacion#12-instalación-nativa-en-linux)
+- [Instalación con Docker](Manual-de-instalacion#13-instalación-con-docker)
 
-**2. Manual de usuario**
-- [Introducción e interfaz](Manual-de-usuario)
+**2. [Manual de usuario](Manual-de-usuario)**
+- [Requisitos previos](Manual-de-usuario#21-requisitos-previos)
+- [Interfaz de usuario](Manual-de-usuario#22-interfaz-de-usuario)
 - [Configuración](Configuracion)
 - [Cómo ejecutar programas](Como-ejecutar-programas)
 - [Excepciones](Excepciones)
