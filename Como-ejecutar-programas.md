@@ -17,6 +17,13 @@ El editor integrado soporta varias pestañas simultáneas, cada una con su propi
 - **Añadir módulo**: el botón “+” crea un módulo adicional vacío. Al ejecutar un programa, todos los módulos abiertos se ensamblan juntos como si fueran ficheros de un mismo programa, compartiendo etiquetas y memoria de datos.
 - **Cerrar pestaña**: el botón “x” elimina el módulo de forma permanente. Esta acción no se puede revertir.
 - **Limpiar pestaña**: borra todo el contenido de la pestaña activa sin cerrarla.
+- **Archivo**: el botón con el icono de carpeta abre un menú con tres opciones:
+  - **Importar ficheros**: abre uno o varios ficheros de código (`.asg`, `.s`, `.asm` o `.txt`) o un `.zip` con varios módulos, y cada fichero se abre en una pestaña nueva. Si ya existe una pestaña con el mismo nombre, se añade un sufijo numérico, por ejemplo `main (2).asg`. Si solo está abierta la pestaña de ejemplo sin modificar (o una pestaña vacía), se sustituye por los ficheros importados. También se pueden importar arrastrando los ficheros sobre el editor. No se puede importar mientras el programa se está ejecutando, y los ficheros que no se pueden importar se indican en el “Log de eventos”.
+  - **Exportar pestaña**: descarga el código de la pestaña activa como fichero `.asg`.
+  - **Exportar todo**: descarga todas las pestañas en un fichero `.zip`, con un fichero por módulo, que se puede volver a importar tal cual.
+
+  Los puntos de interrupción no se incluyen en los ficheros exportados.
+- **Autoguardado**: el código de todas las pestañas, junto con sus puntos de interrupción, se guarda automáticamente en el navegador y se recupera al volver a abrir la aplicación en el mismo navegador. Para conservarlo en otro equipo o compartirlo, se debe exportar a fichero.
 - **Planificador estático**: abre el planificador estático y carga el código de la pestaña activa.
 - **Puntos de interrupción**: permite añadir puntos de interrupción en las líneas deseadas, para ello basta con hacer clic en el margen izquierdo de la línea deseada, lo que hará que aparezca un punto rojo, señal de que se ha añadido correctamente.
   - Para eliminar un punto de interrupción, basta con pulsar sobre el punto rojo y desaparecerá.

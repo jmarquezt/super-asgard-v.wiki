@@ -13,6 +13,7 @@ Manual de usuario de Super Asgard-V, un simulador educativo del procesador DLX/A
 | Versión | Fecha | Autor | Descripción |
 |---|---|---|---|
 | 1.0 | 30/09/2026 | Jorge Márquez Torres | Versión inicial del manual de usuario. |
+| 1.1 | 10/12/2026 | Jorge Márquez Torres | Importación y exportación del código a fichero y autoguardado del editor. |
 
 ## Índice
 
